@@ -1,14 +1,14 @@
 # Prev-I Scoop bucket
 
-[![Tests](https://github.com/Prev-I/scoop-bucket/actions/workflows/ci.yml/badge.svg)](https://github.com/Prev-I/scoop-bucket/actions/workflows/ci.yml)
+[![Tests](https://github.com/gnutella2-community/scoop-bucket/actions/workflows/ci.yml/badge.svg)](https://github.com/gnutella2-community/scoop-bucket/actions/workflows/ci.yml)
 
-A [Scoop](https://scoop.sh) bucket for [Shareaza (Prev-I fork)](https://github.com/Prev-I/Shareaza),
+A [Scoop](https://scoop.sh) bucket for [Shareaza (Prev-I fork)](https://github.com/gnutella2-community/Shareaza),
 an unofficial, maintained fork of the Shareaza peer-to-peer client.
 
 ## Install
 
 ```pwsh
-scoop bucket add prev-i https://github.com/Prev-I/scoop-bucket
+scoop bucket add prev-i https://github.com/gnutella2-community/scoop-bucket
 scoop install prev-i/shareaza-previ
 ```
 
@@ -27,18 +27,18 @@ scoop install vcredist2022
 ## Updates
 
 `bucket/shareaza-previ.json` is generated from each release by the fork's
-[`packaging/render.py`](https://github.com/Prev-I/Shareaza/tree/main/packaging), tested by the
+[`packaging/render.py`](https://github.com/gnutella2-community/Shareaza/tree/main/packaging), tested by the
 fork's packaging workflow, and committed here as part of each release. `scoop update
 shareaza-previ` then installs the new version.
 
 ## Reporting problems
 
 Problems with installing or removing the package: open an issue here. Problems with Shareaza
-itself: [Prev-I/Shareaza issues](https://github.com/Prev-I/Shareaza/issues).
+itself: [gnutella2-community/Shareaza issues](https://github.com/gnutella2-community/Shareaza/issues).
 
 ## Licence
 
-`bucket/shareaza-previ.json` comes from [Prev-I/Shareaza](https://github.com/Prev-I/Shareaza)
+`bucket/shareaza-previ.json` comes from [gnutella2-community/Shareaza](https://github.com/gnutella2-community/Shareaza)
 and is under its licence, GPL-2.0-or-later. The other files are in the public domain (see
 `LICENSE`); most come from Scoop's
 [BucketTemplate](https://github.com/ScoopInstaller/BucketTemplate).

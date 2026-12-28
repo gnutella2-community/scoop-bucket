@@ -2,7 +2,7 @@
 blank_issues_enabled: true
 contact_links:
   - name: Shareaza (Prev-I fork) issues
-    url: https://github.com/Prev-I/Shareaza/issues
+    url: https://github.com/gnutella2-community/Shareaza/issues
     about: Problems with Shareaza itself, not with installing it through Scoop, go here.
   - name: Scoop Community Support
     url: https://github.com/ScoopInstaller/Scoop/discussions
